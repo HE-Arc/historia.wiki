@@ -36,7 +36,7 @@ Puis il doit ensuite répondre à une série de questions en rapport à ce thèm
 
 ![](https://i.imgur.com/Cwy6CzA.png)
 
-Une fois le quiz terminé, un score est calculé en fonction du nombre de réponses correctes. Il est enregistré et affiché dans un panneau de score consultable depuis le menu principal sous forme de leaderboard : 
+Une fois le quiz terminé, un score est calculé en fonction du nombre de réponses correctes. Il est enregistré et affiché dans un panneau de score consultable depuis le menu principal sous forme de leaderboard.
 
 
 
@@ -56,6 +56,9 @@ Une fois le quiz terminé, un score est calculé en fonction du nombre de répon
 - Administrateur : 
     - Création de nouvelles catégories
     - Création de nouvelles questions
+
+- Théorie :
+    - Réaliser des pages théoriques, permettant aux utilisateurs de s'instruire
 
 
 ## 3. Besoins et contraintes
