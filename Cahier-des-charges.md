@@ -3,7 +3,7 @@ Projet Historia
 <font size="4pt"><sup>*Semestre printemps 2022*</sup></font>
 ###### tags: `Projet - Historia`
 
-# <font size="8pt"><b>Cahier des charges : </b></font>
+# <font size="8pt"><b>Cahier des charges </b></font>
 
 <font size="4pt"><strong>Nom du projet : </strong>Historia</font> 
 
