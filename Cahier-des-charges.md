@@ -10,8 +10,6 @@ Projet Historia
 
 <font size="4pt"><strong>Nom du projet : </strong>Historia</font> 
 
-<font size="3pt">_**Professeur**_</font>
-
 ---
 
 <font size="3pt">_**Auteurs :**_</font>
@@ -25,7 +23,6 @@ Projet Historia
     + [2.1 Principaux](#21-principaux)
     + [2.2 Secondaires](#22-secondaires)
   * [3. Besoins et contraintes](#3-besoins-et-contraintes)
-
 
 ---
 
