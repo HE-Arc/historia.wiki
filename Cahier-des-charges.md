@@ -12,9 +12,9 @@ Projet Historia
 ---
 
 <font size="3pt">_**Auteurs :**_</font>
-@Alex.Mozerski 
-@Simon.Meier 
-@Yasmine.Margueron
+Alex Mozerski 
+Simon Meier 
+Yasmine Margueron
 
 ---
 
