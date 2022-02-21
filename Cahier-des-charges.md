@@ -38,7 +38,8 @@ Puis il doit ensuite répondre à une série de questions en rapport à ce thèm
 
 Une fois le quiz terminé, un score est calculé en fonction du nombre de réponses correctes. Il est enregistré et affiché dans un panneau de score consultable depuis le menu principal sous forme de leaderboard :
 
-![](https://i.imgur.com/l4D1fCw.png)
+<img src="https://i.imgur.com/l4D1fCw.png" width="400">
+
 
 
 ### 2.1 Principaux
