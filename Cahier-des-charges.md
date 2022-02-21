@@ -28,16 +28,17 @@ Le projet doit contenir une base de données avec une relation N-N ainsi que dif
 
 L'objectif de notre projet est de développer une application de quiz portant sur des personnages historique.
 
-L'utilisateur peut lancer une partie pouvant porter sur une catégorie, par exemple les sciences:
+L'utilisateur peut lancer une partie pouvant porter sur une catégorie, par exemple les sciences :
 
 ![](https://i.imgur.com/Wbs1q2P.png)
 
-Puis il doit ensuite répondre à une série de questions en rapport à ce thème sous la forme:
+Puis il doit ensuite répondre à une série de questions en rapport à ce thème sous la forme :
 
 ![](https://i.imgur.com/Cwy6CzA.png)
 
-Une fois le quiz terminé, un score est calculé en fonction du nombre de réponses correctes. Il est enregistré et affiché dans un panneau de score consultable depuis le menu principal sous forme de leaderboard.
+Une fois le quiz terminé, un score est calculé en fonction du nombre de réponses correctes. Il est enregistré et affiché dans un panneau de score consultable depuis le menu principal sous forme de leaderboard :
 
+![](https://i.imgur.com/l4D1fCw.png)
 
 
 ### 2.1 Principaux
