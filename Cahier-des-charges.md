@@ -46,7 +46,7 @@ Puis il doit ensuite répondre à une série de questions en rapport avec le th�
 
 Enfin, une fois le quiz terminé, un score est calculé en fonction du nombre de réponses justes. Il est enregistré et affiché dans un panneau de score consultable depuis le menu principal sous forme de leaderboard.
 
-![](https://i.imgur.com/l4D1fCw.png)
+![](https://i.imgur.com/6acmg21.png)
 
 ### 2.1 Principaux
 
