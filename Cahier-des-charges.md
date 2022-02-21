@@ -7,7 +7,7 @@ Projet Historia
 
 <font size="4pt"><strong>Nom du projet : </strong>Historia</font> 
 
-<font size="3pt">_**Professeur**_</font>
+<font size="3pt">_**Professeur**_ : David Grunenwald et Alexander Wohlfahrt</font>
 
 ---
 
