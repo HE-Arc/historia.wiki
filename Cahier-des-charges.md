@@ -20,8 +20,12 @@ Projet Historia
 @Yasmine.Margueron
 
 <font size="5pt"><b>Table des matières : </b></font>
+  * [1. Contexte](#1-contexte)
+  * [2. Objectifs](#2-objectifs)
+    + [2.1 Principaux](#21-principaux)
+    + [2.2 Secondaires](#22-secondaires)
+  * [3. Besoins et contraintes](#3-besoins-et-contraintes)
 
-[[_TOC_]]
 
 ---
 
