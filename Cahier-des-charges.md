@@ -46,7 +46,7 @@ Une fois le quiz terminé, un score est calculé en fonction du nombre de répon
 
 - Base de données :
     - Avoir des catégories de questions
-    - Questions portant sur des personnages historique
+    - Questions portant sur des personnages historique et réponses.
 
 - Page d'accueil :
     - Enregistrement et création de l'utilisateur
@@ -56,11 +56,11 @@ Une fois le quiz terminé, un score est calculé en fonction du nombre de répon
 ### 2.2 Secondaires
 
 - Administrateur : 
-    - Création de nouvelles catégories
-    - Création de nouvelles questions
+    - Création de nouvelles catégories.
+    - Création de nouvelles questions.
 
 - Théorie :
-    - Réaliser des pages théoriques, permettant aux utilisateurs de s'instruire
+    - Réaliser des pages théoriques, permettant aux utilisateurs de s'instruire.
 
 
 ## 3. Besoins et contraintes
