@@ -2,6 +2,7 @@
 ![image](https://user-images.githubusercontent.com/69893166/155285096-2d2dc795-2e15-4066-9c8a-c43da2e711a1.png)
 
 Lorsqu'un utilisateur arrive sur l'application, il ne peut pas consulter les quiz.
+
 Un **visiteur** peut : 
 * Créer un compte en indiquant un pseudo et un mot de passe
 * Se connecter en indiquant son pseudo et son mot de passe
