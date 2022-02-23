@@ -1,4 +1,4 @@
-# Page d'accueil
+# Page d'accueil avec connexion
 
 
 # Création de compte
