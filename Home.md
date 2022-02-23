@@ -1,3 +1,4 @@
-Welcome to the historia wiki!
+Bienvenue sur notre Wiki du projet Historia !
 
+Date de rendu : xxx
 
