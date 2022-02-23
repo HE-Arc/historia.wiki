@@ -54,9 +54,13 @@ Enfin, une fois le quiz terminé, un score est calculé en fonction du nombre de
     - Avoir des catégories de questions.
     - Questions portent sur des personnages historique.
     - Relation question-réponse.
-- Page d'accueil:
+- Administrateur : 
+    - Création de nouvelles catégories.
+    - Création de nouvelles questions et réponses.
+    - Création de quiz.
+- Page d'accueil :
     - Enregistrement et création de l'utilisateur.
-    - Une fois enregistré, accès au démarrage d'un quiz.
+    - Une fois User enregistré, accès au démarrage d'un quiz.
     - Affichage du leaderboard.
 - Page de quiz:
     - Affichage des différentes catégories de quiz.
@@ -64,12 +68,12 @@ Enfin, une fois le quiz terminé, un score est calculé en fonction du nombre de
     - Boucle de jeu:
         - Nombre de questions.
         - Niveau de difficulté.
+- User :
+    - Participation à un quiz.
+    - Avoir un score.
 
 ### 2.2 Secondaires
 
-- Administrateur : 
-    - Création de nouvelles catégories.
-    - Création de nouvelles questions et réponses.
 - Théorie :
     - Réaliser des pages théoriques, permettant aux utilisateurs de s'instruire.
     - Page de réponses et sources / bibliographies (est-ce vraiment la bonne réponse?)
