@@ -3,21 +3,21 @@
 
 Lorsqu'un utilisateur arrive sur l'application, il ne peut pas consulter les quiz.
 Un **visiteur** peut : 
-*Créer un compte en indiquant un pseudo et un mot de passe
-*Se connecter en indiquant son pseudo et son mot de passe
+* Créer un compte en indiquant un pseudo et un mot de passe
+* Se connecter en indiquant son pseudo et son mot de passe
 
 Un **utilisateur** connecté peut : 
-    - Visualiser les catégories des quiz
-    - Visualiser les quiz avec une indication de son score le plus haut, s'il l'a déjà effectué
-    - Participer à un quiz
-    - Lorsqu'il a terminé un quiz, un classement s'affichera en montrant les meilleurs joueurs et également son score
+* Visualiser les catégories des quiz
+* Visualiser les quiz avec une indication de son score le plus haut, s'il l'a déjà effectué
+* Participer à un quiz
+* Lorsqu'il a terminé un quiz, un classement s'affichera en montrant les meilleurs joueurs et également son score
 
 Un **administrateur** peut : 
-    - Créer un quiz
-    - Modifier un quiz
-    - Supprimer un quiz
-    - Créer une catégorie
-    - Gérer les questions de quiz
+* Créer un quiz
+* Modifier un quiz
+* Supprimer un quiz
+* Créer une catégorie
+* Gérer les questions de quiz
 
 
 
