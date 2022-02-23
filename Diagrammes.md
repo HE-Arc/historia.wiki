@@ -7,7 +7,7 @@ Un **visiteur** peut :
 * Créer un compte en indiquant un pseudo et un mot de passe
 * Se connecter en indiquant son pseudo et son mot de passe
 
-Un **utilisateur** connecté peut : 
+Un **utilisateur connecté** peut : 
 * Visualiser les catégories des quiz
 * Visualiser les quiz avec une indication de son score le plus haut, s'il l'a déjà effectué
 * Participer à un quiz
