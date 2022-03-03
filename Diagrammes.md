@@ -27,6 +27,6 @@ Un **administrateur** peut :
 ![relationnal_schema](https://user-images.githubusercontent.com/22440990/155283848-c025aa35-80ed-4462-8a2a-38a21be7e91f.png)
 
 # Navigation
-![schéma_navigation drawio](https://user-images.githubusercontent.com/91063762/156579189-74f73c9c-eefc-4760-89db-a2b071389877.png)
+![image](https://user-images.githubusercontent.com/91063762/156584660-d6538b65-b812-4fc3-b54e-02dd69bbb66a.png)
 
 
