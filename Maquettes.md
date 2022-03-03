@@ -10,10 +10,13 @@
 ![image](https://user-images.githubusercontent.com/69893166/156575123-3a0b7cdb-8ce3-4957-8836-10f96e5c87a2.png)
 
 
-# Question d'un quiz
+# Question d'un quizz
 
+# Création d'un quizz
 
-# Classement du quiz
+# Création d'une question quizz
+
+# Classement du quizz
 
 
 
