@@ -77,6 +77,7 @@ Enfin, une fois le quiz terminé, un score est calculé en fonction du nombre de
 - Théorie :
     - Réaliser des pages théoriques, permettant aux utilisateurs de s'instruire.
     - Page de réponses et sources / bibliographies (est-ce vraiment la bonne réponse?)
+- Système de classements
 
 ## 3. Besoins et contraintes
 
