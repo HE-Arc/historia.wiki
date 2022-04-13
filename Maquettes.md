@@ -9,14 +9,3 @@
 # Sélection d'un quiz
 ![image](https://user-images.githubusercontent.com/69893166/156575123-3a0b7cdb-8ce3-4957-8836-10f96e5c87a2.png)
 
-
-# Question d'un quizz
-
-# Création d'un quizz
-
-# Création d'une question quizz
-
-# Classement du quizz
-
-# Page utilisateur 
-
